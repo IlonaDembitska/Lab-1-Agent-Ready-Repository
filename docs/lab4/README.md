@@ -1,6 +1,6 @@
 # Лабораторна 4 — пакет доказів
 
-- Автор: **Дембіцька Ілона**, група: **** · дата подання: 2026-11-29
+- Автор: **Дембіцька Ілона**, група: **4CS-43** · дата подання: 2026-11-29
 - Курсовий репозиторій: https://github.com/IlonaDembitska/Lab-1-Agent-Ready-Repository · SHA подання: останній коміт `main` на момент знімка (докази прибито до `374e802`)
 - Форк чужого проєкту: https://github.com/IlonaDembitska/bytes.js · SHA подання: `4a71018` (`master`; зміна — гілка `lab4/change` `18f7236`, відкат — `lab4/rollback-drill` `2fcdea2`) · ліцензія проєкту: MIT — [LICENSE](https://github.com/IlonaDembitska/bytes.js/blob/9ddc13b6c66e0cb293616fba246e05db4b6cef4d/LICENSE)
 - Задеплоєний застосунок: https://lab-1-agent-ready-repository.vercel.app (production, відкривається без входу; превʼю-гілки захищені Vercel Authentication)
